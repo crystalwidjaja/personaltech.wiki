@@ -3,6 +3,7 @@
 * Programs are a combination of algorithms and data structures
 * Paradigm: Approach or a methodology or a strategy to be followed for writing software applications
 * Imperative Programming: Programming paradigm that uses statements that change a program's state
+* Object Oriented Programming: Programming paradigm that relies on the concept of classes and objects
 
 # Week 1
 # Week 2
