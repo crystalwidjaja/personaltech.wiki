@@ -1,1 +1,1 @@
-Welcome to the personaltech wiki!
+[Week 0](https://github.com/crystalwidjaja/personaltech/issues/1)
